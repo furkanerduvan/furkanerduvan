@@ -10,20 +10,16 @@ All playable in the browser at [furk4n.itch.io](https://furk4n.itch.io).
 
 <table>
   <tr>
-    <td width="50%"><a href="https://furk4n.itch.io/rings"><img src="https://img.itch.zone/aW1nLzMzMTc4NDUyLnBuZw==/original/FfD%2BnX.png" alt="RINGS cover"></a></td>
-    <td width="50%"><a href="https://furk4n.itch.io/rising"><img src="https://img.itch.zone/aW1nLzMyNzczNDk3LnBuZw==/original/A03xae.png" alt="RISING cover"></a></td>
+    <td width="25%"><a href="https://furk4n.itch.io/rings"><img src="https://img.itch.zone/aW1nLzMzMTc4NDUyLnBuZw==/original/FfD%2BnX.png" alt="RINGS cover"></a></td>
+    <td width="25%"><a href="https://furk4n.itch.io/rising"><img src="https://img.itch.zone/aW1nLzMyNzczNDk3LnBuZw==/original/A03xae.png" alt="RISING cover"></a></td>
+    <td width="25%"><a href="https://furk4n.itch.io/glasslight"><img src="https://img.itch.zone/aW1nLzMyNDAwMTU0LnBuZw==/original/AiJBgG.png" alt="GLASSLIGHT cover"></a></td>
+    <td width="25%"><a href="https://furk4n.itch.io/again"><img src="https://img.itch.zone/aW1nLzMyNDI4MDMxLnBuZw==/original/YlVMV1.png" alt="AGAIN cover"></a></td>
   </tr>
   <tr>
-    <td><b><a href="https://furk4n.itch.io/rings">RINGS</a></b><br>A small game about a tree that grows back.</td>
-    <td><b><a href="https://furk4n.itch.io/rising">RISING</a></b><br>A small game about a phoenix.</td>
-  </tr>
-  <tr>
-    <td><a href="https://furk4n.itch.io/glasslight"><img src="https://img.itch.zone/aW1nLzMyNDAwMTU0LnBuZw==/original/AiJBgG.png" alt="GLASSLIGHT cover"></a></td>
-    <td><a href="https://furk4n.itch.io/again"><img src="https://img.itch.zone/aW1nLzMyNDI4MDMxLnBuZw==/original/YlVMV1.png" alt="AGAIN cover"></a></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://furk4n.itch.io/glasslight">GLASSLIGHT</a></b><br>A little light in a world made of stained glass.</td>
-    <td><b><a href="https://furk4n.itch.io/again">AGAIN</a></b><br>An ASCII runner about falling, getting up and running again.</td>
+    <td valign="top"><b><a href="https://furk4n.itch.io/rings">RINGS</a></b><br>A small game about a tree that grows back.</td>
+    <td valign="top"><b><a href="https://furk4n.itch.io/rising">RISING</a></b><br>A small game about a phoenix.</td>
+    <td valign="top"><b><a href="https://furk4n.itch.io/glasslight">GLASSLIGHT</a></b><br>A little light in a world made of stained glass.</td>
+    <td valign="top"><b><a href="https://furk4n.itch.io/again">AGAIN</a></b><br>An ASCII runner about falling, getting up and running again.</td>
   </tr>
 </table>
 
